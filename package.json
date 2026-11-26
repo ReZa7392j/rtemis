@@ -1,0 +1,19 @@
+{
+  "name": "rtemis-bot",
+  "version": "1.0.0",
+  "description": "Rtemis telegram bot",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "check": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "wrangler": "^4.168.0"
+  }
+}
